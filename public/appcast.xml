@@ -3,6 +3,14 @@
     <channel>
         <title>Only Switch</title>
         <item>
+            <title>3.9.2</title>
+            <pubDate>Sat, 19 Dec 2026 21:45:28 +0100</pubDate>
+            <sparkle:version>323</sparkle:version>
+            <sparkle:shortVersionString>3.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.9.2/OnlySwitch.dmg" length="40316418" type="application/octet-stream" sparkle:edSignature="yyvFU7/yywSssQYwiFpQXK7iQ/fGEUD9OG0xpCvSDS95HxE+TorPNMTGjGsHvIJNLgufJtiERISJSYExJGkBDA=="/>
+        </item>
+        <item>
             <title>3.9.1</title>
             <pubDate>Sat, 12 Dec 2026 22:11:05 +0100</pubDate>
             <sparkle:version>322</sparkle:version>
